@@ -14,13 +14,16 @@
     <parent>
         <groupId>org.nrg</groupId>
         <artifactId>parent</artifactId>
-        <version>1.9.4-SNAPSHOT</version>
+        <version>1.10.0-RC-SNAPSHOT</version>
     </parent>
 
     <artifactId>test</artifactId>
 
     <name>NRG Test Framework</name>
     <description>Provides classes and utility support for NRG and XNAT unit and integration tests.</description>
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+    </properties>
 
     <build>
         <plugins>
